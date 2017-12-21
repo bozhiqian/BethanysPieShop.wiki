@@ -9,10 +9,10 @@ And I also appended few missing change needed when upgrading from core 1.* to co
 
 The following are key references for ths fix. 
 
-https://docs.microsoft.com/en-us/aspnet/core/migration/1x-to-2x/
-https://docs.microsoft.com/en-us/aspnet/core/migration/1x-to-2x/identity-2x
-https://stackoverflow.com/questions/45782446/unable-to-create-migrations-after-upgrading-to-asp-net-core-2-0
-https://elanderson.net/2017/09/unable-to-create-an-object-of-type-applicationdbcontext-add-an-implementation-of-idesigntimedbcontextfactory/
+1. https://docs.microsoft.com/en-us/aspnet/core/migration/1x-to-2x/
+1. https://docs.microsoft.com/en-us/aspnet/core/migration/1x-to-2x/identity-2x
+1. https://stackoverflow.com/questions/45782446/unable-to-create-migrations-after-upgrading-to-asp-net-core-2-0
+1. https://elanderson.net/2017/09/unable-to-create-an-object-of-type-applicationdbcontext-add-an-implementation-of-idesigntimedbcontextfactory/
 
 And plus another Pluralsight course "Upgrading Your ASP.NET Core 1.x Web API to 2.0" at https://app.pluralsight.com/library/courses/aspdotnet-core-2-upgrading-web-api/table-of-contents
 
