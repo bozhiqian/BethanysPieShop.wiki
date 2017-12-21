@@ -7,7 +7,7 @@ _Unable to create an object of type 'AppDbContext'. Add an implementation of 'ID
 
 And I also appended few missing change needed when upgrading from core 1.* to core 2.0. Thanks Gill for your a lot of excellent courses on Pluralsight that I learned. 
 
-The following are key references for ths fix. 
+The following are key references for this fix. 
 
 1. https://docs.microsoft.com/en-us/aspnet/core/migration/1x-to-2x/
 1. https://docs.microsoft.com/en-us/aspnet/core/migration/1x-to-2x/identity-2x
