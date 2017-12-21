@@ -1,5 +1,5 @@
 ### Notification:
-This forked repo is based on Gill's course "Building an Enterprise Application with ASP.NET Core MVC" at https://app.pluralsight.com/library/courses/aspdotnet-core-mvc-enterprise-application/table-of-contents
+This forked repo is based on Gill's course "**Building an Enterprise Application with ASP.NET Core MVC**" at https://app.pluralsight.com/library/courses/aspdotnet-core-mvc-enterprise-application/table-of-contents
 
 
 I fixed the issue occurred when running update-database in the package maanager:
@@ -14,6 +14,6 @@ The following are key references for this fix.
 1. https://stackoverflow.com/questions/45782446/unable-to-create-migrations-after-upgrading-to-asp-net-core-2-0
 1. https://elanderson.net/2017/09/unable-to-create-an-object-of-type-applicationdbcontext-add-an-implementation-of-idesigntimedbcontextfactory/
 
-And plus another Pluralsight course "Upgrading Your ASP.NET Core 1.x Web API to 2.0" at https://app.pluralsight.com/library/courses/aspdotnet-core-2-upgrading-web-api/table-of-contents
+And plus another Pluralsight course "**Upgrading Your ASP.NET Core 1.x Web API to 2.0**" at https://app.pluralsight.com/library/courses/aspdotnet-core-2-upgrading-web-api/table-of-contents
 
-Enjoy watching Gill's ths course "Building an Enterprise Application with ASP.NET Core MVC" from Pluralsight. 🥇 👍 
+Enjoy watching Gill's this course "Building an Enterprise Application with ASP.NET Core MVC" from Pluralsight. 🥇 👍 
